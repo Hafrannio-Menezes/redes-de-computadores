@@ -442,12 +442,12 @@ Trabalho-Redes/
 
 **Para cada protocolo foram executados:**
 
-1. ✅ **Verificação de Interfaces:** `show ipv6 interface brief`
-2. ✅ **Teste de Vizinhança:** Validação da formação de adjacências
-3. ✅ **Análise de Rotas:** `show ipv6 route`
-4. ✅ **Banco de Dados do Protocolo:** Informações específicas de cada protocolo
-5. ✅ **Teste de Ping:** Conectividade entre loopbacks
-6. ✅ **Teste de Traceroute:** Rastreamento de caminho entre roteadores
+1. **Verificação de Interfaces:** `show ipv6 interface brief`
+2. **Teste de Vizinhança:** Validação da formação de adjacências
+3. **Análise de Rotas:** `show ipv6 route`
+4. **Banco de Dados do Protocolo:** Informações específicas de cada protocolo
+5. **Teste de Ping:** Conectividade entre loopbacks
+6. **Teste de Traceroute:** Rastreamento de caminho entre roteadores
 
 ### 🎓 Conclusões
 
