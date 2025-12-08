@@ -477,5 +477,5 @@ A implementação bem-sucedida valida o conhecimento em protocolos de roteamento
 
 ---
 
-Repositório GitHub: Link do Repositório(https://github.com/Hafrannio-Menezes/redes-de-computadores)
-**Vídeo no Youtube:** (https://youtu.be/oiMzhcRVGJ0)
+Repositório GitHub: [Link do Repositório}(https://github.com/Hafrannio-Menezes/redes-de-computadores)
+**Vídeo no Youtube:** https://youtu.be/oiMzhcRVGJ0
